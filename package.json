@@ -1,0 +1,11 @@
+{
+  "name": "claude-buddy",
+  "version": "1.0.0",
+  "description": "A terminal companion pet — deterministic gacha creature from your username",
+  "bin": {
+    "claude-buddy": "./bin/cli.mjs"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["cli", "pet", "terminal", "ascii-art", "companion", "tamagotchi"]
+}
